@@ -1,0 +1,1 @@
+![](https://github.com/erkhaan/cp/blob/main/bigonotation.png)
