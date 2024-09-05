@@ -15,3 +15,10 @@ string s; // {a, b, c}
 cin >> s;
 cout << s << endl; // {a,
 ```
+
+## String sort
+You can sort string like this:
+```C++
+string name = "Alice";
+sort(name.begin(), name.end());
+```
