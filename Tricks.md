@@ -23,7 +23,7 @@ string name = "Alice";
 sort(name.begin(), name.end());
 ```
 
-## Precision
+## Losing precision when using root
 If limitations and solution allow it, its better to don't use root, because you may lose precision and its problematic for comparing similar values
 ```C++
     long double sum = xd * xd + yd * yd;
