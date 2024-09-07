@@ -26,7 +26,6 @@ sort(name.begin(), name.end());
 ## Losing precision when using root
 If limitations and solution allow it, its better to don't use root, because you may lose precision and its problematic for comparing similar values
 ```C++
-    long double sum = xd * xd + yd * yd;
-//    return pow(sum, half) ;
-    return sum;
+//    return pow(x * x + y * y, 0.5) ;
+    return  x * x + y * y;
 ```
